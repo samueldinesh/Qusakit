@@ -1,0 +1,19 @@
+# labs/hadamard_identity.yaml
+# Goal: Demonstrate a key property of the Hadamard (H) gate.
+#
+# The H gate acts as its own inverse. Applying it twice is equivalent
+# to doing nothing (the identity operation).
+#
+# We start in the |0> state.
+# 1. The first H gate transforms |0> into the |+> state.
+# 2. The second H gate transforms |+> back into the |0> state.
+#
+# Measuring in the standard Z basis should therefore yield the '0' outcome
+# with ~100% probability.
+
+state: "0"
+ops:
+  - ["H", null]
+  - ["H", null]
+basis: "Z"
+shots: 1024

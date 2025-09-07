@@ -1,0 +1,16 @@
+# labs/hadamard_superposition.yaml
+# Goal: Demonstrate a key property of the Hadamard (H) gate.
+#
+# The H gate transform the qubit into superpostion state.
+#
+# We start in the |0> state.
+# 1. The first H gate transforms |0> into the |+> state.
+#
+# Measuring in the standard Z basis should therefore yield the '0' or '1' outcome
+# with ~50% probability of each.
+
+state: "0"
+ops:
+  - ["H", null]
+basis: "Z"
+shots: 1024

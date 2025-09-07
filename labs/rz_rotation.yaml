@@ -1,0 +1,16 @@
+# labs/rz_rotation.yaml
+# Goal: See the effect of the Rz gate.
+#
+# An Rz gate rotates the qubit state around the Z-axis of the Bloch sphere.
+# If we start in the |+> state (on the X-axis), an Rz rotation by pi/2
+# should move it to the Y-axis, resulting in the state (|0> + i|1>)/sqrt(2).
+#
+# Measuring this resulting state in the Y basis should yield the '0' outcome
+# with ~100% probability. (Note: Our '0' outcome in the Y basis corresponds
+# to the |y+> eigenvector, which is exactly the state we expect).
+
+state: "+"
+ops:
+  - ["Rz", 1.57079632679] # pi/2
+basis: "Y"
+shots: 1024
